@@ -27,7 +27,7 @@ import hub
 from jsonl import read_jsonl
 from settings import settings
 
-UA = "twicetold-research"
+UA = "critique-overlap-research"
 SEED = 0
 YEARS = range(2018, 2027)
 MAX_PAPERS = 2000

@@ -1,5 +1,5 @@
 [project]
-name = "twicetold"
+name = "critique-overlap"
 version = "0.1.0"
 description = "Claim-level measurement of peer-review homogenization under LLM use"
 requires-python = ">=3.14"

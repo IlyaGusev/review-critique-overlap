@@ -67,7 +67,6 @@ analysis estimates. Keep the saved embeddings: missing review embeddings can cau
 | `data/work/overlap/` | Panel and pair tables |
 | `reports/overlap/` | Statistical summaries and sample sizes |
 | `paper/tables/` | Result tables and `numbers.tex` |
-| `paper/figs/` | Vector PDF figures |
 
 These paths come from `ANALYSIS_DIR`, `ANALYSIS_REPORTS_DIR`, `TABLES_DIR` and `FIGURES_DIR` in settings. The paper
 reads numeric commands from `numbers.tex`, which the script generates from current reports rather than hand-entered
