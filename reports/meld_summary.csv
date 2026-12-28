@@ -1,0 +1,9 @@
+name,value
+threshold,2.745022827148453
+calibration_reviews,110080.0
+pre_source_max,0.3834088532589752
+pre_year_max,1.1061946902654867
+intel_ai_reviews,5000.0
+intel_ai_recall,100.0
+rewrite_reviews,13194.0
+rewrite_recall_min,98.32026875699889
